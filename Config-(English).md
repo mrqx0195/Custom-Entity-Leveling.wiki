@@ -161,7 +161,7 @@ Define entity effects in `effectList`:
             "attribute": "minecraft:generic.max_health",
             "value": 30.0,
             "operation": "add_value",
-            "tooltip": "§c❤ +%s"
+            "tooltip": "§c❤ %s"
           }
         ],
         "effectList": [
